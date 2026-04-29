@@ -9,6 +9,7 @@ agent_workspace
 .env
 server.log
 debug-*.log
+.run
 .coverage
 llama_cache
 .smoke-results
